@@ -9,7 +9,8 @@ PINK = (255, 143, 171)
 COLS = [WHITE, CYAN, YEL, PINK, (183, 241, 113)]
 
 # local cue times (seconds within each scene), filled from the voiceover
-T = json.load(open("crowd_timing.json"))
+import os
+T = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "example_crowds_timing.json")))
 
 random.seed(11)
 def make_crowd(n, cx, cy, rmax, seed):
@@ -254,7 +255,7 @@ def frame(gt):
 if __name__ == "__main__":
     if sys.argv[1] == "stills":
         for ts in [float(x) for x in sys.argv[2:]]:
-            frame(ts).save(f"/home/claude/reel/cstill_{ts:05.2f}.png")
+            frame(ts).save(f"cstill_{ts:05.2f}.png")
     else:
         out = sys.argv[2]
         n = int(TOTAL * FPS)

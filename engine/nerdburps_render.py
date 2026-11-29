@@ -351,7 +351,7 @@ if __name__ == "__main__":
     mode = sys.argv[1]
     if mode == "stills":
         for ts in [float(x) for x in sys.argv[2:]]:
-            frame(ts).save(f"/home/claude/reel/still_{ts:05.2f}.png")
+            frame(ts).save(f"still_{ts:05.2f}.png")
     else:
         out = sys.argv[2]
         n = int(TOTAL * FPS)
