@@ -1,0 +1,10 @@
+{
+  "_dur": {"hook": 5.3, "swirl": 5.9, "everywhere": 9.65, "kids": 2.65, "individual": 5.2, "why": 5.2, "end": 6.2},
+  "_global": {"hook": 5.3},
+  "hook": {"weird": 3.45},
+  "swirl": {"arrow": 1.5, "ccw": 1.55, "count": 3.05},
+  "everywhere": {"p1": 2.05, "p2": 4.2, "p3": 6.35, "same": 8.6},
+  "individual": {"crowd": 1.2, "solo": 2.6},
+  "why": {"q": 2.38, "nobody": 3.88},
+  "end": {"watch": 1.5, "follow": 3.35}
+}
