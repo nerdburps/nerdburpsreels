@@ -1,0 +1,10 @@
+{
+  "_dur": {"hook": 5.85, "meet": 4.25, "mud": 5.25, "eat": 1.7, "zoom": 5.75, "layers": 6.95, "count": 3.45, "digest": 2.4, "end": 2.9},
+  "hook": {"balls": 2.0},
+  "meet": {"mollusk": 2.4},
+  "mud": {"gut": 3.3},
+  "zoom": {"latin": 4.35},
+  "layers": {"bact": 3.3, "sulfur": 5.0},
+  "count": {"num": 1.0},
+  "end": {"follow": 0.2}
+}
