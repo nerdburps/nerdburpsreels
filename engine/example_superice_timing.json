@@ -1,0 +1,11 @@
+{
+  "_dur": {"hook": 5.2, "pykrete": 4.4, "bullet": 2.9, "never": 1.6, "now": 4.95, "recipe": 7.95, "result": 5.5, "energy": 3.75, "end": 3.25},
+  "hook": {"ice": 3.85},
+  "pykrete": {"mix": 2.1},
+  "bullet": {"shot": 1.2},
+  "now": {"hebrew": 1.6, "recipe": 3.5},
+  "recipe": {"fibers": 1.25, "protein": 4.35, "glue": 6.1},
+  "result": {"ten": 2.05, "concrete": 4.25},
+  "energy": {"seventy": 0.95},
+  "end": {"follow": 0.1}
+}
