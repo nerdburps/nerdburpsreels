@@ -1,0 +1,12 @@
+{
+  "_dur": {"hook": 5.1, "uq": 4.95, "weight": 3.05, "bits": 3.4, "sensor": 5.3, "tiny": 2.8, "message": 6.5, "slow": 4.2, "end": 4.0},
+  "hook": {"grav": 3.85},
+  "uq": {"elev": 2.55},
+  "weight": {"num": 1.45},
+  "bits": {"down": 2.0},
+  "sensor": {"meter": 1.55, "pull": 3.45},
+  "tiny": {"five": 0.45, "earth": 1.65},
+  "message": {"hour": 1.95, "word": 5.7},
+  "slow": {"block": 2.05},
+  "end": {"follow": 0.1}
+}
