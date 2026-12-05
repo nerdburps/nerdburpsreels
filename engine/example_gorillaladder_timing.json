@@ -1,0 +1,11 @@
+{
+  "_dur": {"hook": 3.6, "zoo": 6.55, "barrier": 4.35, "camera": 2.15, "climb": 7.25, "height": 3.6, "coop": 7.5, "end": 3.5},
+  "hook": {"out": 2.2},
+  "zoo": {"munch": 3.9, "reach": 4.9},
+  "barrier": {"how": 2.65},
+  "camera": {"trick": 1.1},
+  "climb": {"climb": 2.55, "stand": 5.2, "snap": 6.0},
+  "height": {"feet": 2.1},
+  "coop": {"three": 1.3, "tau": 3.8, "true": 4.0},
+  "end": {"follow": 0.1}
+}
