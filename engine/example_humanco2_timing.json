@@ -1,0 +1,9 @@
+{
+  "_dur": {"hook": 6.2, "bath": 8.6, "years": 9.5, "why": 2.95, "plant": 7.85, "end": 3.6},
+  "hook": {"alive": 4.55},
+  "bath": {"thousands": 2.5, "babies": 4.2, "co2": 6.5},
+  "years": {"y1": 0.3, "v1": 2.05, "y2": 4.5, "v2": 5.6, "jump": 7.55},
+  "why": {"why": 0.3, "more": 1.2},
+  "plant": {"food": 1.75, "air": 3.5, "fossil": 5.75},
+  "end": {"follow": 0.25}
+}
