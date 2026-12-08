@@ -1,0 +1,13 @@
+{
+  "_dur": {"hook": 6.0, "wreck": 5.75, "found": 5.1, "code": 1.85, "scan": 4.25, "xray": 3.25, "match": 3.0, "reveal": 3.4, "mystery": 2.1, "end": 3.2},
+  "hook": {"inside": 3.9},
+  "wreck": {"ship": 2.2, "storm": 3.85, "wales": 4.2},
+  "found": {"detect": 1.05, "padlock": 2.25},
+  "code": {},
+  "scan": {"ct": 2.0},
+  "xray": {"model": 1.05},
+  "match": {"letters": 1.5},
+  "reveal": {"a": 0.92, "n": 1.65, "c": 2.33, "e": 2.85},
+  "mystery": {},
+  "end": {"follow": 0.1}
+}
