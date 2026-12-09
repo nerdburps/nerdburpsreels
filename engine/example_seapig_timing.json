@@ -1,0 +1,12 @@
+{
+  "_dur": {"hook": 3.55, "meet": 5.3, "tokyo": 4.35, "inside": 5.55, "newsp": 1.95, "genome": 5.6, "host": 2.6, "mystery": 2.95, "end": 3.1},
+  "hook": {"skin": 1.75},
+  "meet": {"cuke": 0.85, "walk": 2.35, "feet": 3.95},
+  "tokyo": {"eight": 1.95, "three": 3.1},
+  "inside": {"one": 1.8, "pct": 3.3},
+  "newsp": {"brand": 0.55},
+  "genome": {"seven": 1.0, "missing": 3.3},
+  "host": {"lives": 1.15},
+  "mystery": {"nobody": 1.85},
+  "end": {"follow": 0.15}
+}
