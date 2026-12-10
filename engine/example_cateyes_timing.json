@@ -1,0 +1,11 @@
+{
+  "_dur": {"hook": 5.35, "meet": 6.75, "luna": 4.25, "features": 5.7, "reverse": 3.67, "palin": 6.56, "poodle": 5.47, "end": 3.0},
+  "hook": {"eyes": 2.6},
+  "meet": {"doctors": 1.2, "tangle": 4.65},
+  "luna": {"name": 1.8, "everywhere": 2.4},
+  "features": {"almond": 0.05, "pupils": 1.7, "stripes": 2.95, "faces": 4.05},
+  "reverse": {"human": 1.7},
+  "palin": {"word": 2.7, "memory": 3.9},
+  "poodle": {"woman": 1.45, "poodle": 2.25},
+  "end": {"follow": 0.05}
+}
