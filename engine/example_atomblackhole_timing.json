@@ -1,0 +1,12 @@
+{
+  "_dur": {"hook": 4.3, "bigbang": 4.3, "asteroid": 2.8, "capture": 4.7, "sink": 4.9, "eat": 4.15, "jets": 5.9, "flash": 2.8, "end": 3.4},
+  "hook": {"star": 1.9},
+  "bigbang": {"bang": 2.8},
+  "asteroid": {"eq": 1.9},
+  "capture": {"caught": 3.55},
+  "sink": {"years": 2.7},
+  "eat": {"one": 1.7},
+  "jets": {"jets": 1.8, "boom": 3.3},
+  "flash": {},
+  "end": {"follow": 0.1}
+}
