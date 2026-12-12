@@ -1,0 +1,11 @@
+{
+  "_dur": {"hook": 5.15, "meet": 3.05, "lab": 6.15, "gopher": 4.5, "rattle": 6.85, "history": 6.6, "mystery": 3.6, "end": 3.6},
+  "hook": {"why": 3.2},
+  "meet": {"name": 0.1, "defend": 1.3},
+  "lab": {"models": 2.05, "dozens": 4.0, "oregon": 5.05},
+  "gopher": {"struck": 2.45, "eighty": 3.25},
+  "rattle": {"one": 1.7, "swoop": 3.4, "never": 5.3},
+  "history": {"cascades": 2.45, "1800s": 3.4, "never": 4.6},
+  "mystery": {"rattle": 0.55, "shape": 1.3, "nobody": 2.5},
+  "end": {"follow": 0.1}
+}
