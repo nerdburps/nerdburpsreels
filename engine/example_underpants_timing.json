@@ -1,0 +1,11 @@
+{
+  "_dur": {"hook": 4.9, "swiss": 4.1, "bury": 7.3, "dig": 2.05, "alive": 6.75, "rank": 6.75, "punch": 2.5, "end": 3.0},
+  "hook": {"purpose": 3.8},
+  "swiss": {"proof": 2.4},
+  "bury": {"tea": 3.7, "spots": 5.6},
+  "dig": {"dug": 1.0},
+  "alive": {"microbes": 3.95},
+  "rank": {"garden": 0.3, "organic": 2.4, "lawn": 3.6, "least": 5.5},
+  "punch": {},
+  "end": {"follow": 0.1}
+}
