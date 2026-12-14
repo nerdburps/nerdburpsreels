@@ -1,0 +1,10 @@
+{
+  "_dur": {"hook": 4.7, "meet": 4.05, "oldest": 4.65, "dna": 9.2, "weird": 8.55, "secret": 3.2, "end": 3.25},
+  "hook": {"alive": 3.08},
+  "meet": {"island": 2.6},
+  "oldest": {"num": 0.7, "land": 2.55},
+  "dna": {"variants": 3.3, "repair": 7.1, "cancer": 8.1},
+  "weird": {"old": 1.7, "energy": 4.1, "tidy": 6.3},
+  "secret": {"prove": 1.6},
+  "end": {"follow": 0.2}
+}
