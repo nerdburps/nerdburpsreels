@@ -1,0 +1,42 @@
+{
+ "sarychev.jpg": {
+  "title": "ISS020-E-009048: Sarychev Peak eruption, Kuril Islands",
+  "author": "NASA (photo by astronaut Mike Barratt, ISS Expedition 20)",
+  "date": "2009-06-12",
+  "licence": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/iss020e009048",
+  "onscreen": "Photo: NASA/ISS \u00b7 Sarychev Peak erupting, 2009"
+ },
+ "glacier.jpg": {
+  "title": "Heimdal Glacier, southern Greenland (Operation IceBridge)",
+  "author": "NASA / Operation IceBridge",
+  "date": "2015-10-13",
+  "licence": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000502",
+  "onscreen": "Photo: NASA/Operation IceBridge"
+ },
+ "alps.jpg": {
+  "title": "iss069e025225: The Swiss Alps",
+  "author": "NASA (photo by astronaut Sultan Alneyadi, ISS Expedition 69)",
+  "date": "2023-06-26",
+  "licence": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/iss069e025225",
+  "onscreen": "Photo: NASA/ISS \u00b7 The Swiss Alps from space"
+ },
+ "seaice.jpg": {
+  "title": "Melt pond on Arctic sea ice (Operation IceBridge 2016 Arctic summer campaign)",
+  "author": "NASA / Operation IceBridge",
+  "date": "2016-07",
+  "licence": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000266",
+  "onscreen": "Photo: NASA/Operation IceBridge"
+ },
+ "tambora.jpg": {
+  "title": "STS026-038-056: Tambora Caldera, Sumbawa Island, Indonesia",
+  "author": "NASA (STS-26 crew)",
+  "date": "1988-10",
+  "licence": "Public domain (NASA)",
+  "url": "https://images.nasa.gov/details/s26-38-056",
+  "onscreen": "Photo: NASA \u00b7 Tambora's crater from space, 1988"
+ }
+}
